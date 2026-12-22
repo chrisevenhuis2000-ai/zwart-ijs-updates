@@ -1,0 +1,15 @@
+{
+  "version": "0.2.0",
+  "files": [
+    {
+      "name": "ZwartIJs.pck",
+      "size": 44866012,
+      "sha256": "88f27b0bfec2cde48e97bfbf79fa05ef1cfc78471913fc501ce40e4597d7eb37"
+    },
+    {
+      "name": "ZwartIJs.x86_64",
+      "size": 73519416,
+      "sha256": "d9f79ab89b5ae369aeed11c6052d402e8218cd503bf85b4a235f9c30c46a7c63"
+    }
+  ]
+}
