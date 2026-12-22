@@ -1,6 +1,6 @@
 # Zwart IJs
 
-Coop schaatstocht op natuurijs voor de Steam Deck. Laatste versie: 0.4.0.
+Coop schaatstocht op natuurijs voor de Steam Deck. Laatste versie: 0.5.0.
 
 **[Download het spel](https://github.com/chrisevenhuis2000-ai/zwart-ijs-updates/raw/main/ZwartIJs-SteamDeck.zip)**
 
