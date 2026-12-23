@@ -1,10 +1,10 @@
 {
-  "version": "0.49.0",
+  "version": "0.50.0",
   "files": [
     {
       "name": "ZwartIJs.pck",
-      "size": 1725792,
-      "sha256": "ff6aec2cd9559a57e7fa06ea288949d328a9726fa921b6b3b787c953557e37b6"
+      "size": 1748976,
+      "sha256": "961bb23c08c5c47595fe0ce91de87c12d8c5b46ab661d39b9f519bdc557527ac"
     },
     {
       "name": "ZwartIJs.x86_64",
@@ -15,17 +15,17 @@
   "packs": [
     {
       "name": "personages",
-      "size": 14865412,
-      "full": 20164500,
-      "sha256": "836afb519081f8473d1be427c433d22ccb2713c62812e9fe9c961ccfe8324666",
-      "source": "a39ccfeaaa3655cfcd5b9b725fb0430958662e7a651c887192382ce5e8e65608"
+      "size": 20771169,
+      "full": 31036192,
+      "sha256": "6b8fdaa18e339901ec2e26ef34cd9fb01a0ce0e3ab6d3c892200e07f2317a9cc",
+      "source": "e69d025385eecd97a771f2b7806c580afb45eb9534b333a7751f330f2587bd14"
     },
     {
       "name": "ijshal",
-      "size": 7098537,
-      "full": 29796356,
-      "sha256": "3148ae0393f0b52596feb6c11eff0be00e8b618caf8c056f0d0d2bfde5ee4fe4",
-      "source": "034e164540927da4834ee0d086548e9425b34fed8ff4a5dd1a473b2920b7fa32"
+      "size": 7716260,
+      "full": 32593128,
+      "sha256": "948c0a7c0e8185ad7349a9127b8b5a725025ab30f1f144bf67c9eec6a07c06df",
+      "source": "58852fd923c1728651c797896fd9c5a855169282cd9765aef36ce2663208a62e"
     },
     {
       "name": "geluid",
@@ -50,7 +50,7 @@
     }
   ],
   "zip": {
-    "size": 28735614,
-    "sha256": "6f71b38208af5bd4fabc6c3b2291e5a6d81379439ee8c53a58ca080a5a19a0df"
+    "size": 28752651,
+    "sha256": "c504519f7b169d8d9bac1959aa811ec5ab479b61fa52239c8a41decf8b09137d"
   }
 }
