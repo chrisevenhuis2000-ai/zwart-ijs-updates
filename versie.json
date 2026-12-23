@@ -1,10 +1,10 @@
 {
-  "version": "0.26.0",
+  "version": "0.27.0",
   "files": [
     {
       "name": "ZwartIJs.pck",
-      "size": 88129256,
-      "sha256": "bd16268a05faf4c2da57c79de56e79202a2fce24be313c3566e94191ed57f983"
+      "size": 88135176,
+      "sha256": "4dec4ec3fa93875ea7156275b7dc298a6f56c52f6fb5c3c2ad0136e9b1a77edf"
     },
     {
       "name": "ZwartIJs.x86_64",
@@ -13,7 +13,7 @@
     }
   ],
   "zip": {
-    "size": 103298838,
-    "sha256": "356591597f0c7576708fc67a0024540ef2669fd744186f1dee2bba6d7f628c5e"
+    "size": 103304642,
+    "sha256": "4d082ca7d358095aed8963a771927580a65c38579dfc9bb8cb6f904ed058e204"
   }
 }
