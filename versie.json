@@ -1,10 +1,10 @@
 {
-  "version": "0.43.0",
+  "version": "0.44.0",
   "files": [
     {
       "name": "ZwartIJs.pck",
-      "size": 1641116,
-      "sha256": "14fc84bdd56f77c81c776d90a83cdd690bf4a1c56682f71e6c1b910e3d049179"
+      "size": 1665608,
+      "sha256": "823335fd8edb24f2d0d50fa3a1e3926d18e40af488f1282c990b3786b294673d"
     },
     {
       "name": "ZwartIJs.x86_64",
@@ -22,10 +22,10 @@
     },
     {
       "name": "ijshal",
-      "size": 4451740,
-      "full": 13497080,
-      "sha256": "3eaf1dda68e649942c385dd3f792d20737431ac93ace1ea6416c7ab10227e627",
-      "source": "e47ddfb8b63cd71a7cc1b213ee26d100dc3046839d02ff227ab4571915d39e91"
+      "size": 6092028,
+      "full": 27348088,
+      "sha256": "519edac23d635dcc120fe7e9e488b19c7a73164600493c8659e72884e27f0d3f",
+      "source": "766f0ab32d26cf311abd3fdf4a9bcc5665be4df1ee50152d6b984593c4ea7984"
     },
     {
       "name": "geluid",
@@ -43,14 +43,14 @@
     },
     {
       "name": "natuurijs",
-      "size": 40007651,
-      "full": 43233112,
-      "sha256": "e481c1e2f2ec987a531a6da8f7980789a914299007283abbe9a69268a0a7a0f3",
-      "source": "8a2fbfe17199e6bacbcf66309fd6d45d2cd3533a1ec15726a24249c65968bc40"
+      "size": 46179194,
+      "full": 52655700,
+      "sha256": "c05fc545a91f9e05c55ca6e762f7473aa4510b0b5f0608b6cf461b3dd6bd2ee9",
+      "source": "64025d483b88bbc684e76eb023730ba757bc202d31443b700a30cd1356b2abd1"
     }
   ],
   "zip": {
-    "size": 28669548,
-    "sha256": "6185b2b8a79ec48f12dd4e1a89be6b71a10e722d189f1dd977889b68f8f948a2"
+    "size": 28684000,
+    "sha256": "e94cfcb5f649bec8fa3cc924d36cb8e76fb6503a21dd6aaa045efdd1b1915996"
   }
 }
