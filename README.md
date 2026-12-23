@@ -1,6 +1,6 @@
 # Zwart IJs
 
-Schaatsen met z'n tweeën voor de Steam Deck: samen over natuurijs of tegen elkaar op de 400 meterbaan. Laatste versie: 0.35.0.
+Schaatsen met z'n tweeën voor de Steam Deck: samen over natuurijs of tegen elkaar op de 400 meterbaan. Laatste versie: 0.36.0.
 
 **[Download het spel](https://zwartijs.crixium.net/ZwartIJs-SteamDeck.zip)**
 
@@ -9,4 +9,4 @@ Schaatsen met z'n tweeën voor de Steam Deck: samen over natuurijs of tegen elka
 3. Klik in de map ZwartIJs met rechts op `ZwartIJs.x86_64` en kies Add to Steam.
 4. Ga terug naar de spelmodus. Het spel staat in je bibliotheek onder Niet-Steam.
 
-Daarna haalt het spel nieuwe versies zelf op.
+De eerste keer haalt het spel zelf de rest op, ongeveer 70 MB. Zorg dus dat de Deck dan internet heeft. Daarna haalt het nieuwe versies zelf op.

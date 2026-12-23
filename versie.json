@@ -1,10 +1,10 @@
 {
-  "version": "0.35.0",
+  "version": "0.36.0",
   "files": [
     {
       "name": "ZwartIJs.pck",
-      "size": 88920608,
-      "sha256": "b891f8e0f683bd4a31bdbb553106108f4a5e5deb2d77f0a8ad8d3e462810a28c"
+      "size": 1578280,
+      "sha256": "08d13a1bad65647fe4ac772ff941e476e8c2b72a47f9ad1e86ce7a3dcc7bb415"
     },
     {
       "name": "ZwartIJs.x86_64",
@@ -12,8 +12,45 @@
       "sha256": "d9f79ab89b5ae369aeed11c6052d402e8218cd503bf85b4a235f9c30c46a7c63"
     }
   ],
+  "packs": [
+    {
+      "name": "personages",
+      "size": 12312242,
+      "full": 16961400,
+      "sha256": "64bebbf8e3c384bab951f2b52145836684a6f076f6bb7540fbfca323664a385b",
+      "source": "642709480925e9f9aa2ea9f397cb483ae62b9927f3768b86bfbeb1b29898b86d"
+    },
+    {
+      "name": "ijshal",
+      "size": 3253882,
+      "full": 12098420,
+      "sha256": "f9cff5a8fc4f75124d84077d29b6e5c63edb5767a7248ed37289282f23348a54",
+      "source": "c4855b078cdb4c014735ca16a51f5a1b763fa4e53ebb8d9095bfc3e35fa2e9b4"
+    },
+    {
+      "name": "geluid",
+      "size": 2914505,
+      "full": 3322860,
+      "sha256": "747380d174c18ddc8d7dbf00e4d455efb0d51ce683412e6f25c60e0b05fe1c71",
+      "source": "1111bb13a45022e1a4bdeab6fe3db8b3bc25aecea93b9f792dd82bfdd7988a49"
+    },
+    {
+      "name": "muziek",
+      "size": 11946066,
+      "full": 12675960,
+      "sha256": "47d37438975654d6fae658e9a557396e8884330f12620fd4a4a5714e35f980fa",
+      "source": "450eff4867bf41ae283d1fd53537f57480cf9c69122d5e93e4b6a48250ac1993"
+    },
+    {
+      "name": "natuurijs",
+      "size": 39891714,
+      "full": 42300096,
+      "sha256": "b550bc29787c9ee00217dbb0b58971e8483133202c878a1b1f4f6552741ffb80",
+      "source": "9008823270070defd28736b735fea8745a1d9b2f70482f958e0835641519af43"
+    }
+  ],
   "zip": {
-    "size": 101288900,
-    "sha256": "b0ddaab2c98b7d7efce1a7c585ddb8df093e91da791fd178497d8916e038622c"
+    "size": 28618866,
+    "sha256": "b3c0dc2edcd9eed28cd8d9648d5d381f178b50e0a53621cecd740aae608d4196"
   }
 }
