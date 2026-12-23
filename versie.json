@@ -1,10 +1,10 @@
 {
-  "version": "0.36.0",
+  "version": "0.37.0",
   "files": [
     {
       "name": "ZwartIJs.pck",
-      "size": 1578280,
-      "sha256": "08d13a1bad65647fe4ac772ff941e476e8c2b72a47f9ad1e86ce7a3dcc7bb415"
+      "size": 1582632,
+      "sha256": "948fa8eacd73919e50939acdc11c69789402c55c67c9f339a972d8d02afd7318"
     },
     {
       "name": "ZwartIJs.x86_64",
@@ -29,10 +29,10 @@
     },
     {
       "name": "geluid",
-      "size": 2914505,
-      "full": 3322860,
-      "sha256": "747380d174c18ddc8d7dbf00e4d455efb0d51ce683412e6f25c60e0b05fe1c71",
-      "source": "1111bb13a45022e1a4bdeab6fe3db8b3bc25aecea93b9f792dd82bfdd7988a49"
+      "size": 3592814,
+      "full": 4146540,
+      "sha256": "047de9c47a33465fcb35d8d4b1b564a277613224aba0eec25714b405f8369b39",
+      "source": "8dd80ded6787e7427f46d7d164ccaaad543ef43217b03a6a00a446f9e1c078a9"
     },
     {
       "name": "muziek",
@@ -50,7 +50,7 @@
     }
   ],
   "zip": {
-    "size": 28618866,
-    "sha256": "b3c0dc2edcd9eed28cd8d9648d5d381f178b50e0a53621cecd740aae608d4196"
+    "size": 28622801,
+    "sha256": "bdee214677f5ce7a077c6bae79cacea37cdc81cb667ea7502a637f6fd051663f"
   }
 }
