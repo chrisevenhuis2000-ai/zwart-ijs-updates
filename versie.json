@@ -1,10 +1,10 @@
 {
-  "version": "0.50.0",
+  "version": "0.51.0",
   "files": [
     {
       "name": "ZwartIJs.pck",
-      "size": 1748976,
-      "sha256": "961bb23c08c5c47595fe0ce91de87c12d8c5b46ab661d39b9f519bdc557527ac"
+      "size": 1815616,
+      "sha256": "4e383b36184967b3c6bf817d2da504a08d12c8123a159afa50c91ce1a7459344"
     },
     {
       "name": "ZwartIJs.x86_64",
@@ -43,14 +43,14 @@
     },
     {
       "name": "natuurijs",
-      "size": 46833860,
-      "full": 53314988,
-      "sha256": "39ee2010a21fc47ff5b0c57bccd667c87638a5a8c06662e38f25cd8c29d24ba2",
-      "source": "11cccd64bf4bd500fe36d0ec3bd482c1a489a72aec3f8b34e3c95c965e431d48"
+      "size": 46832998,
+      "full": 53319916,
+      "sha256": "3e93db8c2404e7e267ff1f40f1aeaf0b008bc688e6d6c2ebfeb7f096cccee3f6",
+      "source": "b0868a6cc5769cb29ee19ac4653b031c317e2dd8af08d20cc2a996cc837d0766"
     }
   ],
   "zip": {
-    "size": 28752651,
-    "sha256": "c504519f7b169d8d9bac1959aa811ec5ab479b61fa52239c8a41decf8b09137d"
+    "size": 28809387,
+    "sha256": "f9011dbd9c8740a38ffcb8f22d725607fde12abb1a7c1224c14342afa316e114"
   }
 }
