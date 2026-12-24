@@ -1,10 +1,10 @@
 {
-  "version": "0.56.0",
+  "version": "0.57.0",
   "files": [
     {
       "name": "ZwartIJs.pck",
-      "size": 1824640,
-      "sha256": "af9706e9e70f464e4722388a755a6a2dfd4b88a7963b31e63adf50fc4550b590"
+      "size": 1825664,
+      "sha256": "9d1ec36ecbf208f6ebdafa1642ee22d4456c7d5c46d54796e9a397c884a9df80"
     },
     {
       "name": "ZwartIJs.x86_64",
@@ -15,17 +15,17 @@
   "packs": [
     {
       "name": "personages",
-      "size": 20771169,
-      "full": 31036192,
-      "sha256": "6b8fdaa18e339901ec2e26ef34cd9fb01a0ce0e3ab6d3c892200e07f2317a9cc",
-      "source": "e69d025385eecd97a771f2b7806c580afb45eb9534b333a7751f330f2587bd14"
+      "size": 20753466,
+      "full": 31060352,
+      "sha256": "1e675e9ffa943051d230fd9738d6b91fec96b9d427fb2cee4b1f776c70c2251d",
+      "source": "f8318b87b9e9b5d921e0be48ad1e9e07f6a532ec1f13117e37671ffa35e89df5"
     },
     {
       "name": "ijshal",
-      "size": 7716260,
-      "full": 32593128,
-      "sha256": "948c0a7c0e8185ad7349a9127b8b5a725025ab30f1f144bf67c9eec6a07c06df",
-      "source": "58852fd923c1728651c797896fd9c5a855169282cd9765aef36ce2663208a62e"
+      "size": 7755468,
+      "full": 32637960,
+      "sha256": "8a0b962d67b1b39e5f095b818c8ba37eb5782ab53998d4120b4b9199703a4ed8",
+      "source": "82978e031caca93e534e11d90313fdeeb2e1e3130a0b54ff2a688a8bfb406de3"
     },
     {
       "name": "geluid",
@@ -43,14 +43,14 @@
     },
     {
       "name": "natuurijs",
-      "size": 46832998,
-      "full": 53319916,
-      "sha256": "3e93db8c2404e7e267ff1f40f1aeaf0b008bc688e6d6c2ebfeb7f096cccee3f6",
-      "source": "b0868a6cc5769cb29ee19ac4653b031c317e2dd8af08d20cc2a996cc837d0766"
+      "size": 77206048,
+      "full": 94224136,
+      "sha256": "4dffd995c7a3b63d720dda6886624d1480d5ab89dd4606700809f68b7ac32745",
+      "source": "885d3afc3a13e66b6e4443c49f000e940a13450c27e66f2cbfc352c8876f07c9"
     }
   ],
   "zip": {
-    "size": 28818527,
-    "sha256": "7e8388f22fbc6cd96f191f4776baeef5954b20e507fbc19f40367a57af6b4132"
+    "size": 28819588,
+    "sha256": "0ac442a185dac04aef31a205459ebfb472b95b5d4f4f2611fea15ad120332d0e"
   }
 }
