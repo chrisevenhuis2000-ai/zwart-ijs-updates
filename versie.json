@@ -1,10 +1,10 @@
 {
-  "version": "0.63.0",
+  "version": "0.64.0",
   "files": [
     {
       "name": "ZwartIJs.pck",
-      "size": 1874396,
-      "sha256": "32cd8c9f91778f31def700de3b58a6871bef80393c5d01b7f7083e107be05915"
+      "size": 1874972,
+      "sha256": "dfac2220ba1aca821f5ea2fe7e5a790e2362541a712e7c09993d20546cce9c7f"
     },
     {
       "name": "ZwartIJs.x86_64",
@@ -22,10 +22,10 @@
     },
     {
       "name": "ijshal",
-      "size": 10713434,
-      "full": 36134336,
-      "sha256": "b1893fe01dfff79c84248512c07861e7da6c19991623abb1adc7184f9a11232a",
-      "source": "5ffa1d201cd48254dc078b148bfb7f5617577465ac8f61960235b2acf5c43efe"
+      "size": 11505051,
+      "full": 37184612,
+      "sha256": "bc30a420bad00d462bf0f6edcba47364829dfdf47642a968a99d1802f48b67f0",
+      "source": "c69e87a9dceb7280135546f0613230f51ca80774efcacd091d503598b1e61c7c"
     },
     {
       "name": "geluid",
@@ -50,7 +50,7 @@
     }
   ],
   "zip": {
-    "size": 28863602,
-    "sha256": "becba07383ef8efb182cc07ab79813a1f177e06c3181afa7186ec672cc1fe507"
+    "size": 28863981,
+    "sha256": "895c8713e5d0454dcf0766c83548d2ff974d455f69b3b20a9d9051ff0df90af3"
   }
 }
